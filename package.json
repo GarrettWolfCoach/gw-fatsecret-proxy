@@ -1,0 +1,9 @@
+{
+  "name": "gw-fatsecret-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fixed-IP FatSecret micro-service for GW Portal food search (holds creds, caches, whitelisted by FatSecret).",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" }
+}
